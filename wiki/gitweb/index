@@ -11,7 +11,7 @@ item-label-2=Articles
 item-icon-2=CONTACTS
 item-link-3=gitweb.wiki/about
 item-label-3=About
-item-icon-3=ABOUT
+item-icon-3=INFO
 
 #paragraph
 text=Welcome to the GitWeb Wiki&r. Here you will find infomation on GitWeb and more about it.
