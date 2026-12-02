@@ -3,16 +3,19 @@ image=https://i.imgur.com/tC7ZKpE.png
 text=&f&lGitWeb Wiki
 
 #navigation
-item-link-1=welcome.official
+item-link-1=gitweb.wiki
 item-label-1=Home
 item-icon-1=HOME
-item-link-2=gitweb.wiki
+item-link-2=gitweb.wiki/index
 item-label-2=Articles
 item-icon-2=CONTACTS
-item-link-2=gitweb.wiki/index
 item-link-3=gitweb.wiki/about
 item-label-3=About
 item-icon-3=ABOUT
+
+#paragraph
+text=Welcome to the GitWeb Wiki&r. Here you will find infomation on GitWeb and more about it.
+padding=10
 
 #footer
 title=Gitweb Wiki
