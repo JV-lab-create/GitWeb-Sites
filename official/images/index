@@ -1,0 +1,27 @@
+
+#paragraph
+text=Images.official
+#navigation
+item-link-1=images.official
+item-label-1=Home
+item-icon-1=HOME
+item-link-2=images.offical/content
+item-label-2=Content
+item-icon-2=PICTURE
+item-link-3=images.offical/downloads
+item-label-3=Downloads
+item-icon-3=IMPORT
+#banner
+image=https://raw.githubusercontent.com/JV-lab-create/GitWeb-Sites/refs/heads/master/official/images/banner_basic_blue.png
+text=banner_basic_blue.png
+#banner
+image=https://raw.githubusercontent.com/JV-lab-create/GitWeb-Sites/refs/heads/master/official/images/banner_basic_red.png
+text=banner_basic_red.png
+#banner
+image=https://raw.githubusercontent.com/JV-lab-create/GitWeb-Sites/refs/heads/master/official/images/banner_basic_yellow.png
+text=banner_basic_yellow.png
+
+#footer
+title=Images
+sub-title=Website that shows images
+home-page=images.official
