@@ -6,12 +6,9 @@ text=&f&lOfficial Index
 item-link-1=welcome.official
 item-label-1=Home
 item-icon-1=HOME
-item-link-2=welcome.official/websites
-item-label-2=Official Index
+item-link-2=index.official
+item-label-2=GitWeb Index
 item-icon-2=CONTACTS
-item-link-4=welcome.official/report
-item-label-4=Report
-item-icon-4=ERROR
 
 #paragraph
 text=Welcome to the Index&r. Here you will find a list of all the websites currently available on GitWeb. This list is manually generated so new websites may not show up straight away.
