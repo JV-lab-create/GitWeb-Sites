@@ -14,8 +14,9 @@ item-label-3=About
 item-icon-3=INFO
 
 #paragraph
-text=Welcome to the GitWeb Wiki&r. Here you will find infomation on GitWeb and more about it.
-padding=10
+text=Here we have the most important infomation about the GitWeb Internet, we also have info about the browser too. Thats cool! To check out the Articles click the button that says that!
+#divider
+size=20
 
 #footer
 title=Gitweb Wiki
